@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "LVZC Wiki"
   text: "Kennisbank van de Liga van Vlaamse Zweefvliegclubs"
-  tagline: "DTO-handboek, procedures en formulieren – ZweefApp – AIR (Accident & Incident Reporting)"
+  tagline: "DTO-handboek, procedures en formulieren – ZweefApp – AIR (Accident & Incident Reporting) – Dashboard secretariaat"
   actions:
     - theme: brand
       text: Naar de DTO
@@ -32,6 +32,11 @@ features:
     details: Een voorval melden in AIR, stap voor stap – en de afhandeling door club, VC en Safety Manager, tot en met de melding aan DGLV via ECCAIRS 2.
     link: /air/
     linkText: Naar AIR
+  - icon: 🗄️
+    title: Dashboard (secretariaat)
+    details: Het LVZC Admin-dashboard – leden, facturatie, steekkaarten, vloot, DTO-opvolging, rapportage en beheer van de competenties.
+    link: /dashboard/
+    linkText: Naar het dashboard
 ---
 
 ## Welkom
@@ -52,6 +57,7 @@ Deze wiki bundelt de informatie die piloten, leerlingen, instructeurs en functie
 | 🪂 **Brevethouder** | [Recentheidsvereisten](/dto/handboek/permanente-vereisten) · [Passagiers](/dto/handboek/permanente-vereisten#_8-5-vliegen-met-passagiers) · [Bijkomende startwijzen](/dto/procedures/startwijzen) |
 | 👨‍🏫 **Instructeur FI(S)** | [Taken van de FI(S)](/dto/handboek/operaties#_9-3-taken-van-de-fi-s) · [Refreshers](/dto/procedures/refreshers) · [Opleidingen voor instructeurs](/dto/procedures/instructeurs) |
 | 🚨 **Voorval gehad?** | [Voorval melden in AIR](/air/melden/) · [Het meldformulier](/air/melden/formulier) |
+| 🗄️ **Secretariaat** | [Dashboard: overzicht](/dashboard/) · [Facturatie](/dashboard/club#facturatie) · [Rapportage](/dashboard/rapportage) · [DTO-opvolging](/dashboard/dto) |
 | 🗂️ **AHoT / clubbestuur** | [AIR: meldingen afhandelen](/air/beheer/) · [Wie doet wat](/dto/procedures/#_1-3-wie-doet-wat) · [Formulieren](/dto/formulieren) · [Jaarverslag en self-check](/dto/procedures/andere#_7-6-jaarverslag-en-self-check) |
 
 ### Contact DTO
