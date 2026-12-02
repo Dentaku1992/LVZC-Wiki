@@ -14,7 +14,7 @@ hero:
       link: /dto/formulieren
     - theme: alt
       text: Voorval melden
-      link: /air/
+      link: /air/melden/
 
 features:
   - icon: 📘
@@ -29,7 +29,7 @@ features:
     linkText: Naar ZweefApp
   - icon: 🚨
     title: AIR – Accident & Incident Reporting
-    details: Het melden en opvolgen van voorvallen, ongevallen en ernstige incidenten. (In opbouw)
+    details: Een voorval melden in AIR, stap voor stap – en de afhandeling door club, VC en Safety Manager, tot en met de melding aan DGLV via ECCAIRS 2.
     link: /air/
     linkText: Naar AIR
 ---
@@ -41,7 +41,7 @@ Deze wiki bundelt de informatie die piloten, leerlingen, instructeurs en functie
 ::: danger Ongeval of ernstig incident?
 1. Zorg eerst voor veiligheid en hulp: **112**.
 2. Meld **onmiddellijk telefonisch** aan de AAIU(Be): **+32 2 277 44 33** of **+32 476 76 18 65**.
-3. Volg daarna het volledige [stappenplan uit het handboek](/dto/handboek/veiligheid#_6-2-2-ongeval-of-ernstig-incident-onmiddellijk-handelen) en registreer het voorval in [AIR](https://air.lvzc.be).
+3. Volg daarna het volledige [stappenplan uit het handboek](/dto/handboek/veiligheid#_6-2-2-ongeval-of-ernstig-incident-onmiddellijk-handelen) en registreer het voorval in [AIR](/air/melden/).
 :::
 
 ### Snel naar
@@ -51,7 +51,8 @@ Deze wiki bundelt de informatie die piloten, leerlingen, instructeurs en functie
 | 🧑‍🎓 **Leerling-piloot** | [Opleiding SPL stap voor stap](/dto/procedures/spl) |
 | 🪂 **Brevethouder** | [Recentheidsvereisten](/dto/handboek/permanente-vereisten) · [Passagiers](/dto/handboek/permanente-vereisten#_8-5-vliegen-met-passagiers) · [Bijkomende startwijzen](/dto/procedures/startwijzen) |
 | 👨‍🏫 **Instructeur FI(S)** | [Taken van de FI(S)](/dto/handboek/operaties#_9-3-taken-van-de-fi-s) · [Refreshers](/dto/procedures/refreshers) · [Opleidingen voor instructeurs](/dto/procedures/instructeurs) |
-| 🗂️ **AHoT / clubbestuur** | [Wie doet wat](/dto/procedures/#_1-3-wie-doet-wat) · [Formulieren](/dto/formulieren) · [Jaarverslag en self-check](/dto/procedures/andere#_7-6-jaarverslag-en-self-check) |
+| 🚨 **Voorval gehad?** | [Voorval melden in AIR](/air/melden/) · [Het meldformulier](/air/melden/formulier) |
+| 🗂️ **AHoT / clubbestuur** | [AIR: meldingen afhandelen](/air/beheer/) · [Wie doet wat](/dto/procedures/#_1-3-wie-doet-wat) · [Formulieren](/dto/formulieren) · [Jaarverslag en self-check](/dto/procedures/andere#_7-6-jaarverslag-en-self-check) |
 
 ### Contact DTO
 

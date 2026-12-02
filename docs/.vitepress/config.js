@@ -65,7 +65,15 @@ export default defineConfig({
         ]
       },
       { text: 'ZweefApp', link: '/zweefapp/', activeMatch: '^/zweefapp/' },
-      { text: 'AIR', link: '/air/', activeMatch: '^/air/' }
+      {
+        text: 'AIR',
+        activeMatch: '^/air/',
+        items: [
+          { text: 'Overzicht', link: '/air/' },
+          { text: 'Voorval melden', link: '/air/melden/' },
+          { text: 'Beheer & afhandeling', link: '/air/beheer/' }
+        ]
+      }
     ],
 
     sidebar: {
@@ -74,7 +82,30 @@ export default defineConfig({
         { text: 'ZweefApp', items: [{ text: 'Overzicht', link: '/zweefapp/' }] }
       ],
       '/air/': [
-        { text: 'AIR', items: [{ text: 'Overzicht', link: '/air/' }] }
+        { text: 'AIR', items: [{ text: 'Overzicht', link: '/air/' }] },
+        {
+          text: '🪂 Melden (alle piloten)',
+          collapsed: false,
+          items: [
+            { text: 'Wat, wanneer en waarom', link: '/air/melden/' },
+            { text: 'Het formulier stap voor stap', link: '/air/melden/formulier' },
+            { text: 'Na de melding', link: '/air/melden/na-de-melding' }
+          ]
+        },
+        {
+          text: '🗂️ Beheer & afhandeling',
+          collapsed: false,
+          items: [
+            { text: 'Rollen, rechten en aanmelden', link: '/air/beheer/' },
+            { text: 'Dashboard', link: '/air/beheer/dashboard' },
+            { text: 'Een melding afhandelen', link: '/air/beheer/afhandeling' },
+            { text: 'ECCAIRS 2 / E5X', link: '/air/beheer/eccairs' },
+            { text: 'Publiek maken', link: '/air/beheer/publiek' },
+            { text: 'Export en rapportages', link: '/air/beheer/export-rapportages' },
+            { text: 'Gebruikers, clubs, instellingen', link: '/air/beheer/administratie' },
+            { text: 'Referentie en FAQ', link: '/air/beheer/referentie' }
+          ]
+        }
       ]
     },
 

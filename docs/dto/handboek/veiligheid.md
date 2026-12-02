@@ -42,7 +42,7 @@ Elk ander lid kan elk voorval dat hij/zij waarneemt melden, en wordt daartoe aan
 
 AIR ([air.lvzc.be](https://air.lvzc.be)) is het interne platform van de LVZC voor het rapporteren en opvolgen van voorvallen. Bij een melding geeft AIR aan dat DGLV binnen 24 uur gebeld moet worden en toont het telefoonnummer. Daarna verzamelt AIR alle gegevens voor de melding in ECCAIRS 2.
 
-Elk voorval wordt zo snel mogelijk in AIR geregistreerd. De verdere opvolging, analyse en afhandeling van het voorval gebeurt in AIR. Zie ook het wikigedeelte [AIR](/air/).
+Elk voorval wordt zo snel mogelijk in AIR geregistreerd. De verdere opvolging, analyse en afhandeling van het voorval gebeurt in AIR. Zie ook het wikigedeelte AIR: [voorval melden](/air/melden/) en [beheer en afhandeling](/air/beheer/).
 
 ### 6.2.5 Verantwoordelijkheden
 

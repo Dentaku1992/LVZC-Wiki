@@ -2,3 +2,21 @@
 .vp-doc td:first-child a[href$='.pdf'] {
   white-space: nowrap;
 }
+
+/* AIR: twee ingangen naast elkaar */
+.air-entry {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+.air-entry .custom-block {
+  margin: 8px 0;
+}
+
+/* Screenshots: kader en schaduw */
+.vp-doc img[src*='/air/img/'] {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin: 12px 0;
+}
