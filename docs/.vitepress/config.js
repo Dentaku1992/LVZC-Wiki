@@ -73,11 +73,26 @@ export default defineConfig({
           { text: 'Voorval melden', link: '/air/melden/' },
           { text: 'Beheer & afhandeling', link: '/air/beheer/' }
         ]
-      }
+      },
+      { text: 'Dashboard (secretariaat)', link: '/dashboard/', activeMatch: '^/dashboard/' }
     ],
 
     sidebar: {
       '/dto/': dtoSidebar,
+      '/dashboard/': [
+        {
+          text: '🗄️ Dashboard (secretariaat)',
+          items: [
+            { text: 'Overzicht en toegang', link: '/dashboard/' },
+            { text: 'Leden en lidgegevens', link: '/dashboard/leden' },
+            { text: "Clubpagina's", link: '/dashboard/club' },
+            { text: 'DTO', link: '/dashboard/dto' },
+            { text: 'Rapportage', link: '/dashboard/rapportage' },
+            { text: 'Beheer', link: '/dashboard/beheer' },
+            { text: 'Sync en nachtelijke taken', link: '/dashboard/sync' }
+          ]
+        }
+      ],
       '/zweefapp/': [
         { text: 'ZweefApp', items: [{ text: 'Overzicht', link: '/zweefapp/' }] }
       ],
