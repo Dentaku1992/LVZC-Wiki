@@ -1,0 +1,4 @@
+/* Formuliercodes (bv. Form.DTO-F.301-08) niet over twee regels laten breken */
+.vp-doc td:first-child a[href$='.pdf'] {
+  white-space: nowrap;
+}

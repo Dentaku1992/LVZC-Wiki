@@ -3,112 +3,58 @@ layout: home
 
 hero:
   name: "LVZC Wiki"
-  text: "Kennisbank ZweefApp en Vliegen binnen LVZC"
-  tagline: "Alle informatie voor piloten, instructeurs en beheerders"
+  text: "Kennisbank van de Liga van Vlaamse Zweefvliegclubs"
+  tagline: "DTO-handboek, procedures en formulieren – ZweefApp – AIR (Accident & Incident Reporting)"
   actions:
     - theme: brand
-      text: Voor Piloten
-      link: /piloten/
+      text: Naar de DTO
+      link: /dto/
     - theme: alt
-      text: Voor Instructeurs
-      link: /instructeurs/
+      text: Formulieren
+      link: /dto/formulieren
     - theme: alt
-      text: Voor Administrators
-      link: /zweefapp/
+      text: Voorval melden
+      link: /air/
 
 features:
+  - icon: 📘
+    title: DTO – BE.DTO.130
+    details: Het volledige DTO-organisatiehandboek online, de stap-voor-stap procedures per opleiding en alle formulieren om te downloaden.
+    link: /dto/
+    linkText: Naar de DTO
   - icon: 📱
-    title: Voor Administrators
-    details: Handleiding voor het gebruik en beheer van ZweefApp
+    title: ZweefApp
+    details: Handleidingen voor het digitale DTO- en LVZC-administratieplatform Zweef.App. (In opbouw)
     link: /zweefapp/
-  - icon: 👨‍🏫
-    title: Voor Instructeurs
-    details: Informatie en richtlijnen voor instructeurs
-    link: /instructeurs/
-  - icon: 🪂
-    title: Voor Piloten
-    details: Alles wat je moet weten als piloot
-    link: /piloten/
+    linkText: Naar ZweefApp
+  - icon: 🚨
+    title: AIR – Accident & Incident Reporting
+    details: Het melden en opvolgen van voorvallen, ongevallen en ernstige incidenten. (In opbouw)
+    link: /air/
+    linkText: Naar AIR
 ---
 
-## Welkom bij de LVZC Wiki
+## Welkom
 
-Deze wiki bevat alle informatie die je nodig hebt als piloot, instructeur of beheerder van ZweefApp binnen de Liga van Vlaamse Zweefvliegclubs.
+Deze wiki bundelt de informatie die piloten, leerlingen, instructeurs en functiehouders binnen de **Liga van Vlaamse Zweefvliegclubs vzw (LVZC)** nodig hebben.
 
-### Voor wie is deze wiki?
-
-<div class="tip custom-block" style="padding-top: 8px">
-
-**👨‍💼 Administrators & Beheerders**
-
-Ben je verantwoordelijk voor het beheer van ZweefApp binnen je club? Bekijk de [ZweefApp Beheer sectie](/zweefapp/) voor:
-- Configuratie en instellingen
-- Lidmaatschap beheer
-- Privacy en GDPR
-- API-mogelijkheden
-
-[Ga naar ZweefApp Beheer →](/zweefapp/)
-
-</div>
-
-<div class="tip custom-block" style="padding-top: 8px">
-
-**👨‍🏫 Instructeurs**
-
-Als instructeur vind je hier alle informatie over opleidingen, procedures en richtlijnen.
-
-[Ga naar Instructeurs sectie →](/instructeurs/)
-
-</div>
-
-<div class="tip custom-block" style="padding-top: 8px">
-
-**🪂 Piloten**
-
-Ben je piloot bij LVZC? Hier vind je praktische informatie over vliegen, reserveren en clubzaken.
-
-[Ga naar Piloten sectie →](/piloten/)
-
-</div>
-
-### Snel starten
-
-::: details 🆕 Nieuw bij LVZC?
-Als je nieuw bent bij LVZC, begin dan bij de [Piloten sectie](/piloten/) om meer te leren over de club en hoe je kunt beginnen met vliegen.
+::: danger Ongeval of ernstig incident?
+1. Zorg eerst voor veiligheid en hulp: **112**.
+2. Meld **onmiddellijk telefonisch** aan de AAIU(Be): **+32 2 277 44 33** of **+32 476 76 18 65**.
+3. Volg daarna het volledige [stappenplan uit het handboek](/dto/handboek/veiligheid#_6-2-2-ongeval-of-ernstig-incident-onmiddellijk-handelen) en registreer het voorval in [AIR](https://air.lvzc.be).
 :::
 
-::: details 🔧 Beheerder worden?
-Bekijk de [ZweefApp Beheer handleiding](/zweefapp/) voor alle informatie over het beheren van ZweefApp, van basisinstellingen tot geavanceerde API-integraties.
-:::
+### Snel naar
 
-::: details 👨‍🏫 Instructeur?
-Ga naar de [Instructeurs sectie](/instructeurs/) voor procedures, richtlijnen en documentatie specifiek voor instructeurs.
-:::
+| Ik ben… | Begin hier |
+|---|---|
+| 🧑‍🎓 **Leerling-piloot** | [Opleiding SPL stap voor stap](/dto/procedures/spl) |
+| 🪂 **Brevethouder** | [Recentheidsvereisten](/dto/handboek/permanente-vereisten) · [Passagiers](/dto/handboek/permanente-vereisten#_8-5-vliegen-met-passagiers) · [Bijkomende startwijzen](/dto/procedures/startwijzen) |
+| 👨‍🏫 **Instructeur FI(S)** | [Taken van de FI(S)](/dto/handboek/operaties#_9-3-taken-van-de-fi-s) · [Refreshers](/dto/procedures/refreshers) · [Opleidingen voor instructeurs](/dto/procedures/instructeurs) |
+| 🗂️ **AHoT / clubbestuur** | [Wie doet wat](/dto/procedures/#_1-3-wie-doet-wat) · [Formulieren](/dto/formulieren) · [Jaarverslag en self-check](/dto/procedures/andere#_7-6-jaarverslag-en-self-check) |
 
-### Over deze Wiki
+### Contact DTO
 
-Deze wiki wordt onderhouden door LVZC en bevat:
-- ✅ Actuele informatie over ZweefApp
-- ✅ Praktische handleidingen en checklists
-- ✅ Antwoorden op veelgestelde vragen
-- ✅ Best practices en aanbevelingen
-
-### Bijdragen
-
-Heb je suggesties voor verbetering of heb je fouten gevonden? Neem contact op met de wiki-beheerders via GitHub of je clubbestuur.
-
-### Belangrijke Links
-
-- 🔗 [ZweefApp Website](https://www.gliding.app/)
-- 🔗 [ZweefApp API Documentatie](https://documenter.getpostman.com/view/25434528/2s8ZDX5PRi)
-- 🔗 [ZweefApp Privacy Policy](https://www.gliding.app/nl/privacy.html)
-- 🔗 [GitHub Repository](https://github.com/Dentaku1992/LVZC-Wiki)
-
----
-
-<div style="text-align: center; margin-top: 2rem; color: var(--vp-c-text-2);">
-
-**Liga van Vlaamse Zweefvliegclubs**  
-Laatst bijgewerkt: {{ new Date().toLocaleDateString('nl-NL', { year: 'numeric', month: 'long', day: 'numeric' }) }}
-
-</div>
+- **DTO-secretariaat:** Stationsstraat 35, 3320 Hoegaarden – [dto@lvzc.be](mailto:dto@lvzc.be) – 0496 67 25 05
+- **LVZC-secretariaat:** Roklijf 37, 9300 Aalst – [info@lvzc.be](mailto:info@lvzc.be)
+- **Websites:** [www.lvzc.be](https://www.lvzc.be) · [lvzc.zweef.app](https://lvzc.zweef.app) · [air.lvzc.be](https://air.lvzc.be)
