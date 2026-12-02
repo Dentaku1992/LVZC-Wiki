@@ -80,5 +80,5 @@ Het dashboard maakt PDF-documenten met de gegevens van een lid: de liervergunnin
 Een nieuwe versie van de PDF (bv. de lidkaart van volgend jaar) laad je op bij het bestaande document. Het dashboard toont welke velden erbij kwamen of verdwenen. Elke versie blijft bewaard.
 
 ::: info pdftk
-Voor het invullen van PDF-formulieren gebruikt de server het programma **pdftk**. Ontbreekt het, dan toont deze pagina een rode waarschuwing *pdftk werkt niet op deze server*. Op de schermafbeelding hierboven is dat het geval, omdat ze op een testomgeving gemaakt werd.
+Voor het invullen van PDF-formulieren gebruikt de server het programma **pdftk**. Ontbreekt het, dan toont deze pagina een rode waarschuwing *pdftk werkt niet op deze server*. Opladen en de velden controleren gaat dan nog wel, maar invullen (voorbeeld, downloads, links) niet.
 :::
